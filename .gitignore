@@ -1,0 +1,35 @@
+# User config (contains tokens and personal settings — never commit)
+config.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# py2app build artifacts
+build/
+dist/
+*.egg-info/
+
+# App bundles and archives
+*.app
+*.zip
+*.dmg
+
+# Logs
+*.log
+*.err
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Claude / Superpowers internal
+.claude/
+docs/superpowers/
+HANDOFF.md
